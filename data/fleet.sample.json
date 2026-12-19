@@ -1,0 +1,6 @@
+[{"host":"db-prod-01","os":"Linux/Oracle","cpu":42,"mem":78,"disk":81},
+ {"host":"db-prod-02","os":"Linux/Oracle","cpu":35,"mem":71,"disk":64},
+ {"host":"app-01","os":"Linux","cpu":18,"mem":44,"disk":37},
+ {"host":"win-app-01","os":"Windows","cpu":55,"mem":61,"disk":52},
+ {"host":"win-db-02","os":"Windows","cpu":88,"mem":94,"disk":91},
+ {"host":"jump-01","os":"Linux","cpu":4,"mem":22,"disk":30}]
